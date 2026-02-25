@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rares\\OneDrive\\Desktop\\Red-Eye-Detection-and-Removal\\OpenCVApplication-VS2015_OCV31_basic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32A91DE2-9143-4739-B125-240F7165D21B}|OpenCVApplication.vcxproj|C:\\Users\\Rares\\OneDrive\\Desktop\\Red-Eye-Detection-and-Removal\\OpenCVApplication-VS2015_OCV31_basic\\OpenCVApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{32A91DE2-9143-4739-B125-240F7165D21B}|OpenCVApplication.vcxproj|solutionrelative:OpenCVApplication.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OpenCVApplication.cpp",
+              "DocumentMoniker": "C:\\Users\\Rares\\OneDrive\\Desktop\\Red-Eye-Detection-and-Removal\\OpenCVApplication-VS2015_OCV31_basic\\OpenCVApplication.cpp",
+              "RelativeDocumentMoniker": "OpenCVApplication.cpp",
+              "ToolTip": "C:\\Users\\Rares\\OneDrive\\Desktop\\Red-Eye-Detection-and-Removal\\OpenCVApplication-VS2015_OCV31_basic\\OpenCVApplication.cpp",
+              "RelativeToolTip": "OpenCVApplication.cpp",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAAACYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-21T20:16:05.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

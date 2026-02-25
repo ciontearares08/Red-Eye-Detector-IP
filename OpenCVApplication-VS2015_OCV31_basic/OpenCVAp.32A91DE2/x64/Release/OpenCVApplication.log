@@ -1,0 +1,18 @@
+﻿  stdafx.cpp
+  common.cpp
+  OpenCVApplication.cpp
+C:\Users\Rares\OneDrive\Desktop\Red-Eye-Detection-and-Removal\OpenCVApplication-VS2015_OCV31_basic\OpenCVApplication.cpp(216,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/OpenCVApplication.cpp')
+  
+C:\Users\Rares\OneDrive\Desktop\Red-Eye-Detection-and-Removal\OpenCVApplication-VS2015_OCV31_basic\OpenCVApplication.cpp(170,6): warning C4101: 'toIgnore': unreferenced local variable
+  (compiling source file '/OpenCVApplication.cpp')
+  
+  Generating code
+  160 of 163 functions (98.2%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  OpenCVApplication.vcxproj -> C:\Users\Rares\OneDrive\Desktop\Red-Eye-Detection-and-Removal\OpenCVApplication-VS2015_OCV31_basic\x64\Release\OpenCVApplication.exe
+  OpenCV\dll\Release\opencv_ffmpeg310_64.dll
+  OpenCV\dll\Release\opencv_world310.dll
+          2 file(s) copied.
